@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flower Bouquet</title>
+  <link rel="stylesheet" type="text/css" href="bou_style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="main1.js"></script>
+</head>
+<body>
+  <svg viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg">
+    <g id="stems" stroke="#3c8a42" stroke-width="5" fill="none">
+      <path d="M300,650 C300,400 220,350 220,250" />
+      <path d="M300,650 C300,400 280,330 260,240" />
+      <path d="M300,650 C300,400 320,330 340,240" />
+      <path d="M300,650 C300,400 380,350 380,250" />
+      <path d="M300,650 C300,400 250,350 300,230" />
+    </g>
+
+    <g id="bow" transform="translate(300,585)">
+      <path d="M0,0 
+               C -70,-30 -110,-60 -70,-75 
+               C -40,-85 -15,-40 0,0 Z"
+            fill="none"
+            stroke="#000000"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            opacity="0.9" />
+
+      <path d="M0,0 
+               C 70,-30 110,-60 70,-75 
+               C 40,-85 15,-40 0,0 Z"
+            fill="none"
+            stroke="#000000"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            opacity="0.9" />
+
+      <path d="M -5,5 C -25,35 -40,60 -25,68" 
+            stroke="#000000"
+            stroke-width="4"
+            stroke-linecap="round"
+            fill="none"
+            opacity="0.9"/>
+      <path d="M 5,5 C 25,35 40,60 25,68"
+            stroke="#000000"
+            stroke-width="4"
+            stroke-linecap="round"
+            fill="none"
+            opacity="0.9"/>
+
+      <circle cx="0" cy="0" r="7" fill="#d97a86" opacity="0.95"/>
+    </g>
+
+<g id="flowers" transform="translate(0, 0)">
+  
+  <circle cx="275" cy="240" r="31" fill="#d94c64" opacity="0.9"/>
+  <circle cx="365" cy="250" r="29" fill="#e57383" opacity="0.9"/>
+  <circle cx="405" cy="260" r="27" fill="#d95768" opacity="0.88"/>
+
+  <circle cx="210" cy="205" r="30" fill="#e2707f" opacity="0.9"/>
+  <circle cx="300" cy="195" r="30" fill="#e16375" opacity="0.9"/>
+  <circle cx="345" cy="200" r="31" fill="#d94c64" opacity="0.91"/>
+  
+  <circle cx="235" cy="155" r="30" fill="#e05d75" opacity="0.9"/>
+  <circle cx="280" cy="145" r="31" fill="#e57483" opacity="0.9"/>
+  <circle cx="370" cy="160" r="28" fill="#d94c64" opacity="0.88"/>
+  <image href="img1.png" x="205" y="10" width="250" height="250"/>
+  <image href="img2.png" x="160" y="68" width="200" height="200"/>
+  <image href="img3.png" x="320" y="140" width="150" height="150"/>
+  <image href="img4.png" x="130" y="185" width="165" height="165"/>
+  <image href="img5.png" x="185" y="80" width="275" height="275"/>
+</g>
+</svg>
+<button id="walkhome" onclick="goNext()">Click Here Evil Abhi</button>
+</body>
+</html>

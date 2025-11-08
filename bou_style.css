@@ -1,0 +1,57 @@
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffffff;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(137, 180, 192, 0.7);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(137, 180, 192, 0.9);
+}
+
+body {
+    background:linear-gradient(to bottom, #e8a3ad, rgb(202, 191, 191));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+svg {
+    width: 600px;
+    height: 700px;
+    z-index: 10;
+    position: relative;
+}
+
+#walkhome {
+    z-index: 2;
+    position: relative;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    background-color: teal;
+    font-size: 20px;
+    padding: 15px 18px;
+    width: fit-content;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    cursor: url('heart15.png') 10 10, auto;
+}
+
+@media(max-width: 768px){
+    #walkhome{
+        font-size: 16px;
+    }
+}

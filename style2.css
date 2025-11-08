@@ -1,0 +1,131 @@
+
+
+ body {
+    background: linear-gradient(to bottom, #ecaab4, rgb(202, 191, 191));
+    margin: 0;
+    padding: 0;
+    width: 100%;
+ 
+
+}
+
+#wrapper {
+    position: relative;
+    min-height: 150vh;
+}
+
+
+@keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+
+.fixed_heading {
+    position: fixed;
+    margin-top: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: left;
+    color: #353434;
+    background-color: #e1d7d7;
+    z-index: 1000;
+    padding: 20px;
+    font-weight: bold;
+
+    animation: fadeIn 1.5s ease-out;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    margin-top: 150px;
+    color: #444242;
+    margin-left: 15px;
+
+}
+
+
+#jetaime:hover, #jetaime:active {
+    cursor: url('moon15.png') 10 10, auto;
+    transform: scale(1.02);
+}
+
+p {
+    font-style: italic;
+    display: inline;
+    color: rgb(0, 89, 89);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #ffffff;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(137, 180, 192, 0.7);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(137, 180, 192, 0.9);
+}
+
+#day {
+    font-size: 17px;
+}
+
+h3 {
+    display: block;
+    width: 80%; 
+    margin: 0; 
+}
+
+h2 {
+    margin: 0;
+}
+
+.container h2, .container h3 {
+    margin: 5px;
+}
+
+button{
+    color: white;
+    background-color: rgb(202, 191, 191);
+    border: none;
+    height: 50px;
+    width: 50px;
+}
+
+button:hover {
+    cursor: url('heart15.png') 10 10, auto;
+}
+
+
+@media (max-width: 768px) {
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 1.4em;
+    }
+}
+
+
+
+
+
+
